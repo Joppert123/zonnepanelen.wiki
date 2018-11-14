@@ -1,3 +1,2 @@
-#  Welcome to the zonnepanelen wiki!
-
+#  Welcome to the wiki!
 ***
